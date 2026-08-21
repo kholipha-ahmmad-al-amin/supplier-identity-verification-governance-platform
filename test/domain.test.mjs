@@ -1,0 +1,1 @@
+import{it,expect}from'vitest';import{createRegistry}from'../domain.mjs';it('verifies identity',()=>{const r=createRegistry();r.submit({id:'IDV-403'});expect(r.verify('IDV-403').state).toBe('verified')});
